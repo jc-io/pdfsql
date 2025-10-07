@@ -1,0 +1,55 @@
+# Joseph Chen
+
++1 (510) 299-1821 | josephsoftengineering@gmail.com | github.com/jc-io | linkedin.com/in/joch2436 | Castro Valley, CA
+
+# Programming Languages
+
+# Cloud & Infrastructure
+
+# Software Tools
+
+Python   
+HTML/CSS/JavaScript   
+SQL
+
+AWS ● Terraform Kubernetes/Docker
+
+Unix/Linux   
+Git Source Control   
+Jira
+
+# Experience
+
+# Machine Learning Engineer | Ancestry.com, Inc, San Francisco, CA | October 2023 - March 2024
+
+Customer Segmentation Model
+
+Collaborated with Ancestry’s analytics and database teams to deploy a model profi ling the current user base, improving personalization and marketing strategies.   
+Secured internal access to necessary datasets and performed extensive data cleaning to ensure quality and usability.   
+Normalized data by removing unused fi elds, creating new tables, and generating subset datasets for testing. Designed and built a scalable data pipeline using an existing framework, tailored to handle inputs of any size. Leveraged asynchronous workers to enable efficient parallel processing of large datasets.   
+Deployed the pipeline on AWS Lambda, ensuring it is serverless, cost-effective, and automatically triggered on defi ned schedule.   
+Tools: AWS S3, AWS Sagemaker, AWS EC2, AWS Redshift, AWS Lambda, Jenkins, Terraform, Github
+
+Machine Learning Engineer Intern | Ancestry.com, Inc , Lehi, UT | June 2023 - September 2023
+
+Record Embedding Model Partnered with Ancestry’s Data Science Interns to deploy a model to group demographics and perform text-based searches on United States Census data. Engineered a scalable ML pipeline for the creation of sentence embeddings, improving processing efficiency and consistency.   
+■ Enabled Data Scientists to analyze U.S. Census data and uncover meaningful patterns rapidly. Tools: AWS S3, AWS Sagemaker, AWS EC2, Jenkins, Terraform, Github, Pytorch
+
+BLIP Model
+
+Migrated Ancestry’s BLIP image captioning system to the ML team’s updated architecture by replacing the synchronous model with an asynchronous deployment, signifi cantly improving efficiency and scalability. Contributed to Ancestry’s internal innovation by enabling the use of the BLIP image captioning model in a company-wide hackathon.
+
+■ Tools: AWS S3, AWS Sagemaker, AWS EC2, Jenkins, Terraform, Github, Pytorch
+
+# Projects
+
+# ImageGen | January 2024 - March 2024
+
+Project Manager: Lead a team of 6 programmers to deploy models to design a demo website that generates images and prompts using pre-trained models.   
+Models used: Generative AI: StableDiffusion, Large Language Model: Zephyr 7B, ComputerVision: BLIP Tools: AWS Amplify, Github, Jira, Figma
+
+# Education
+
+# ● University of Colorado Boulder: Master's in Computer Science | October 2024 - Expected June 2026
+
+○ Foundations of Autonomous Systems Certifi cate | University of Colorado Boulder | July 4, 2025 ○ Computing, Ethics, and Society Certifi cate | University of Colorado Boulder | May 10, 2025 ○ Network Systems: Principles in Practice Certifi cate | University of Colorado Boulder | March 14, 2025 University of California, Santa Cruz: Bachelor of Science in Computer Science | September 2020 - June 2024 ○ Relevant Coursework: Data Structures and Algorithms | Introduction to Software Engineering | Artifi cial Intelligence | Introduction to Natural Language Processing

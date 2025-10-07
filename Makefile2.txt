@@ -1,0 +1,56 @@
+# -----------------------------
+# Configuration
+# -----------------------------
+BACKEND_CONTAINER=pdf_graph_backend
+MINERU_CONTAINER=mineru_service
+POSTGRES_CONTAINER=pdf_graph_postgres
+UPLOADS_DIR=uploads
+SAMPLE_PDF=test.pdf
+API_URL=http://localhost:8080/api
+
+# -----------------------------
+# Targets
+# -----------------------------
+.PHONY: all build up down logs test clean
+
+all: build up
+
+# Build Docker images
+build:
+	docker compose build
+
+# Start Docker Compose environment
+up:
+	mkdir -p $(UPLOADS_DIR)
+	docker compose up -d
+
+# Stop environment
+down:
+	docker compose down
+
+# Show logs
+logs:
+	docker compose logs -f
+
+# Clean uploads and containers
+clean:
+	docker compose down -v
+	rm -rf $(UPLOADS_DIR)
+
+# Test API endpoints with curl
+test:
+	@if [ ! -f $(SAMPLE_PDF) ]; then \
+		echo "Creating sample PDF..."; \
+		echo "Sample PDF content" > $(SAMPLE_PDF); \
+	fi
+	@echo "Uploading PDF..."
+	curl -s -X POST $(API_URL)/documents/upload -F "file=@$(SAMPLE_PDF)" | tee upload_response.json
+	DOC_ID=$$(jq -r '.documentId' upload_response.json); \
+	echo "Checking status..."; \
+	curl -s $(API_URL)/documents/$$DOC_ID/status | jq; \
+	echo "Fetching markdown..."; \
+	curl -s $(API_URL)/documents/$$DOC_ID/markdown | jq; \
+	echo "Triggering entity extraction..."; \
+	curl -s -X POST $(API_URL)/documents/$$DOC_ID/extract | jq; \
+	echo "Listing all documents..."; \
+	curl -s $(API_URL)/documents | jq
